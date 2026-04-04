@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-white/10 backdrop-blur-xl border border-white/20 rounded-2xl shadow-2xl hover:shadow-neon-blue/50 transition-all duration-300;
+  }
+  
+  .neon-glow {
+    box-shadow: 0 0 20px rgba(0, 212, 255, 0.5);
+  }
+  
+  .btn-primary {
+    @apply bg-gradient-to-r from-neon-blue to-blue-500 hover:from-blue-500 hover:to-neon-blue text-black font-bold py-3 px-8 rounded-xl transition-all duration-300 transform hover:scale-105 hover:shadow-neon-glow;
+  }
+  
+  .btn-gold {
+    @apply bg-gradient-to-r from-yellow-400 to-gold-accent hover:from-gold-accent hover:to-yellow-400 text-black font-bold py-3 px-8 rounded-xl transition-all duration-300 transform hover:scale-105;
+  }
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+

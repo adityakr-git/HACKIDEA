@@ -1,0 +1,14 @@
+{
+  "name": "hackidea",
+  "version": "1.0.0",
+  "description": "AI-powered idea-to-startup ecosystem",
+  "scripts": {
+    "install:all": "cd client && npm install && cd ../server && npm install",
+    "dev": "concurrently \"cd client && npm run dev\" \"cd server && npm run dev\"",
+    "build": "cd client && npm run build"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
+
